@@ -1,0 +1,1 @@
+This repo was created to get working on the Drupal module, but now that communication has been established with the original module author and we've been added as maintainers, we need to transition our work to drupal.org .  For the time being at least, we will keep this github repo updated as well.  So we need to define the workflow for the transition, and for moving forward.
